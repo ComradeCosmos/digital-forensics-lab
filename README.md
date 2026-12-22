@@ -51,7 +51,7 @@ You can directly run all tools and scripts inside your native WSL environment:
 
 ```bash
 # Enter the lab workspace
-cd /mnt/c/Users/alkes/.gemini/antigravity-ide/scratch/digital-forensics-lab
+cd digital-forensics-lab
 
 # Run the interactive teaching laboratory
 python3 interactive_tutor.py
